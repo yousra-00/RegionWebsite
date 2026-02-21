@@ -1,0 +1,4 @@
+.azkar-card:hover {
+  transform: translateY(-6px);
+  transition: 0.25s ease;
+}

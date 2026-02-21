@@ -1,0 +1,8 @@
+.my-card::-webkit-scrollbar {
+  width: 5px; 
+  margin: 10px;
+}
+.my-card::-webkit-scrollbar-thumb {
+  background-color:  rgba(238, 176, 6, 0.367); 
+  border-radius: 10px;
+}

@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri&display=swap');
+
+:root {
+  --bg-dark: #0f1b1e;
+  --bg-soft: #1f2937;
+
+  --gold-soft: #d8b98a;
+  --gold-dark: #b89b6a;
+
+  --text-main: #f5efe6;
+  --text-soft: #e0d6c8;
+
+  --border-soft: #c9b28c;
+}
+
+.surah-page {
+  background: linear-gradient(to bottom, var(--bg-soft), var(--bg-dark));
+  min-height: 100vh;
+  padding: 60px 20px;
+  font-family: 'Amiri', serif;
+  margin: auto;
+}
+
+.surah-header {
+  background: rgba(216, 185, 138, 0.12);
+  border: 1.5px solid var(--border-soft);
+  border-radius: 18px;
+  padding: 18px 70px;
+  margin: 0 auto 50px;
+  width: fit-content;
+  position: relative;
+  backdrop-filter: blur(6px);
+}
+
+.surah-header h1 {
+  font-size: 32px;
+  color: var(--gold-soft);
+  letter-spacing: 2px;
+}
+
+.surah-header::before,
+.surah-header::after {
+  content: "۞";
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--gold-dark);
+  font-size: 26px;
+}
+
+.surah-header::before {
+  left: 20px;
+}
+
+.surah-header::after {
+  right: 20px;
+}
+
+.ayahs-container {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.ayah {
+  font-size: 22px;
+  line-height: 2.6;
+  color: var(--text-soft);
+  margin: 0 4px;
+}
+
+.ayah:hover {
+  color: var(--text-main);
+  transition: 0.3s;
+}
+
+.ayah-number {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--gold-dark);
+  border-radius: 50%;
+  font-size: 14px;
+  color: var(--gold-soft);
+  margin: 0 6px;
+}
+
+.error {
+     background: linear-gradient(to bottom, var(--bg-soft), var(--bg-dark));
+      min-height: 100vh;
+  color: var(--gold-soft);
+  text-align: center;
+   font-size:40px;
+    font-weight:900;
+         display:flex;
+         justify-content:center;
+         align-items: center;
+}

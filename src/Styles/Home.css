@@ -1,0 +1,9 @@
+.prayer-card:hover {
+  transform: translateY(-6px);
+  transition: 0.25s ease;
+}
+.footer {
+  background-color:  #1f2937;
+  padding:15px;
+  color:#fbeec3;
+}

@@ -1,0 +1,50 @@
+.storyPage {
+     background: linear-gradient(to bottom, var(--bg-soft), var(--bg-dark));
+  min-height: 100vh;
+  padding: 60px 20px;
+}
+.storyHeader {
+      background: rgba(216, 185, 138, 0.12);
+  border: 1.5px solid var(--border-soft);
+  border-radius: 18px;
+  padding: 18px 70px;
+  margin: 0 auto 20px;
+  width: fit-content;
+  position: relative;
+  backdrop-filter: blur(6px);
+}
+.storyHeader h1 {
+      font-size: 35px;
+  color: var(--gold-soft);
+  letter-spacing: 2px;
+}
+.storyContainer {
+      max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+.storyContainer p {
+     font-size: 25px;
+  line-height: 2.6;
+  color: var(--text-soft);
+  margin: 0 4px;
+}
+
+.icon {
+animation-name:bouncing;
+animation-timing-function:linear;
+animation-iteration-count: infinite;
+animation-duration:1.5s;
+position:relative;
+}
+@keyframes bouncing {
+    0%,
+    10% ,
+    20%,
+    50%,80%,100% {
+        transform: translateY(0);
+    }
+    40%,60%{
+        transform:translatey(-10px)
+    }
+}

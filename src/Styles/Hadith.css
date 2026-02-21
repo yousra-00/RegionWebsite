@@ -1,0 +1,15 @@
+.hadith-card:hover {
+  transform: translateY(-6px);
+  transition: 0.25s ease;
+}
+.hadith-card:hover div.showbutton {
+   visibility: visible !important;
+}
+.showhidden {
+    cursor: pointer;
+    font-size: 15px;
+}
+.showhidden:hover {
+    color:black !important;
+     transition: 0.25s ease !important;
+}

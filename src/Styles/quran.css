@@ -1,0 +1,63 @@
+.quran-card:hover {
+  transform: translateY(-6px);
+  transition: 0.25s ease;
+}
+.quran-card:hover div.options {
+   visibility: visible !important;
+}
+.option:hover {
+    color:black !important;
+     transition: 0.25s ease !important;
+}
+.quranImg {
+    position: relative;
+     background-image: url('../assets/quran.jpg');
+          color: #1f2937;
+          padding: 30px;
+          background-repeat: no-repeat;
+          background-size: cover;
+        
+}
+.quranImg::before {
+    content: '';
+    position: absolute;
+    top:0;
+    left:0;
+    background-color: rgba(0, 0, 0, 0.493) !important;
+    width:100%;
+    height:100%;
+}
+.surah-search {
+  width: 100%;
+  max-width: 420px;
+  padding: 14px 18px;
+  margin: 30px auto 10px;
+  display: block;
+
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid #c9b28c;
+  border-radius: 14px;
+
+  color: #1f2937;
+  font-size: 16px;
+  outline: none;
+  text-align: right;
+}
+@media(max-width:991px) {
+  .surah-search {
+    width:80%
+  }
+}
+.surah-search::placeholder {
+  color: #1f2937;
+}
+
+.surah-search:focus {
+   box-shadow:0 0 5px 1px rgba(220, 166, 18, 0.67), 0px 0 5px 1px #1f2937;
+   transition: 0.5s;
+  
+}
+.surah-search:focus::placeholder {
+   visibility: hidden;
+   
+}
